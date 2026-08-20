@@ -14,17 +14,3 @@ async def main():
 
 asyncio.run(main())
 
-
-
-
-
-
-
-# git init
-# git add main.py
-# git commit -m "hello world so'zini chiqardik"
-# git status
-# git log
-# git checkout
-# git add .
-# git reset .
